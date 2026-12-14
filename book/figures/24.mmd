@@ -1,0 +1,11 @@
+flowchart TD
+    A["Metered activity"]
+    B{"Outcome window complete?"}
+    C["Hold provisional cases"]
+    D["Count verified successes"]
+    E["Reprice expansion"]
+    A --> B
+    B -->|No| C
+    B -->|Yes| D
+    C --> E
+    D --> E

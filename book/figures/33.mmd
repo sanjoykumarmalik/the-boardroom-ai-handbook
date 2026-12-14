@@ -1,0 +1,10 @@
+flowchart TD
+    A["Contested decision"]
+    B{"Independent route usable?"}
+    C["Restore access"]
+    D["Reconsider facts"]
+    E["Repair and learn"]
+    A --> B
+    B -->|No| C
+    B -->|Yes| D
+    D --> E

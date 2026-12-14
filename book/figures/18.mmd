@@ -1,0 +1,19 @@
+flowchart TD
+    N0["Source record"]
+    N1["Meaning and origin"]
+    N0 --> N1
+    N2["Quality by group"]
+    N0 --> N2
+    N3["Permission and location"]
+    N0 --> N3
+    N4["Admission review"]
+    N1 --> N4
+    N2 --> N4
+    N3 --> N4
+    N5["Restrict and repair"]
+    N4 --> N5
+    N6["Approve narrow use"]
+    N4 --> N6
+    N7["Review corrections"]
+    N6 --> N7
+    N7 --> N4

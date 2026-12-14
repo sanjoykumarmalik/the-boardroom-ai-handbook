@@ -1,0 +1,21 @@
+flowchart TD
+    N0["Eligible population"]
+    N1["Assisted"]
+    N0 --> N1
+    N2["Other routes"]
+    N0 --> N2
+    N3["Resolved"]
+    N1 --> N3
+    N4["Referred"]
+    N1 --> N4
+    N5["Abandoned"]
+    N1 --> N5
+    N6["Check reopening window"]
+    N3 --> N6
+    N7["Verified outcomes"]
+    N6 --> N7
+    N8["Reversals"]
+    N6 --> N8
+    N9["Compare outcomes"]
+    N2 --> N9
+    N7 --> N9

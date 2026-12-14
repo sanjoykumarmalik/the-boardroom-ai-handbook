@@ -1,0 +1,21 @@
+flowchart TD
+    N0["Explore"]
+    N1["Validate"]
+    N0 --> N1
+    N2["Pilot"]
+    N1 --> N2
+    N3["Retire"]
+    N1 --> N3
+    N4["Production"]
+    N2 --> N4
+    N2 --> N3
+    N5["Scale"]
+    N4 --> N5
+    N6["Optimize"]
+    N4 --> N6
+    N4 --> N3
+    N5 --> N6
+    N6 --> N4
+    N6 --> N3
+    N7["Transfer obligations"]
+    N3 --> N7

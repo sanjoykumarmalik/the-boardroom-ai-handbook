@@ -1,0 +1,11 @@
+flowchart TD
+    A["Internal answer"]
+    B{"Could someone rely on it?"}
+    C["Check source quality"]
+    D["Review the promise"]
+    E["Trace customer outcome"]
+    A --> B
+    B -->|No| C
+    B -->|Yes| D
+    C --> E
+    D --> E

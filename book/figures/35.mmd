@@ -1,0 +1,10 @@
+flowchart TD
+    A["Backup contract"]
+    B{"Independent in tested outage?"}
+    C["Fund reduced service"]
+    D["Exercise transfer"]
+    E["Measure backlog clearance"]
+    A --> B
+    B -->|No| C
+    B -->|Yes| D
+    D --> E

@@ -1,0 +1,11 @@
+flowchart TD
+    A["Customer obligation"]
+    B{"Can wording vary safely?"}
+    C["Lock required content"]
+    D["Test generated text"]
+    E["Inspect delivered letter"]
+    A --> B
+    B -->|No| C
+    B -->|Yes| D
+    C --> E
+    D --> E

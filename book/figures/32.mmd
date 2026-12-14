@@ -1,0 +1,11 @@
+flowchart TD
+    A["Credible consequence"]
+    B{"Prohibited or uncontrolled?"}
+    C["Assess remaining risk"]
+    D["Stop affected use"]
+    E["Set review intensity"]
+    A --> B
+    B -->|Yes| D
+    B -->|No| C
+    C --> E
+    D --> E

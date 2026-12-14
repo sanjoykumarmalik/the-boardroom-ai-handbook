@@ -1,0 +1,21 @@
+flowchart TD
+    N0["L0 Inform"]
+    N1["L1 Recommend"]
+    N0 --> N1
+    N2["L2 Prepare"]
+    N1 --> N2
+    N3["L3 Approved execution"]
+    N2 --> N3
+    N4["Hold for human action"]
+    N2 --> N4
+    N5["L4 Within limits"]
+    N3 --> N5
+    N6["Verify settlement"]
+    N3 --> N6
+    N7["L5 Bounded autonomy"]
+    N5 --> N7
+    N5 --> N6
+    N8["Continuous oversight"]
+    N7 --> N8
+    N9["Reduce or suspend"]
+    N8 --> N9

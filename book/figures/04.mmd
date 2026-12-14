@@ -1,0 +1,11 @@
+flowchart TD
+    A["Proposed resolution"]
+    B{"Reserved matter?"}
+    C["Executive mandate"]
+    D["Board deliberation"]
+    E["Record limits and return date"]
+    A --> B
+    B -->|No| C
+    B -->|Yes| D
+    C --> E
+    D --> E

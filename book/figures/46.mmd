@@ -1,0 +1,10 @@
+flowchart TD
+    A["Board material"]
+    B{"Approved for this use?"}
+    C["Keep outside service"]
+    D["Check against originals"]
+    E["Secretary confirms record"]
+    A --> B
+    B -->|No| C
+    B -->|Yes| D
+    D --> E

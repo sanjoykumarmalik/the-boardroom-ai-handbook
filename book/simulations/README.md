@@ -1,0 +1,17 @@
+# Decision simulations
+
+- [S01 · The $50 million signature](../simulations/01.md)
+- [S02 · The missing savings](../simulations/02.md)
+- [S03 · Refunds after midnight](../simulations/03.md)
+- [S04 · A missing group of candidates](../simulations/04.md)
+- [S05 · The new price of a request](../simulations/05.md)
+- [S06 · The translated attachment](../simulations/06.md)
+- [S07 · The second provider fails](../simulations/07.md)
+- [S08 · Profit in the summary](../simulations/08.md)
+- [S09 · A smaller service team](../simulations/09.md)
+- [S10 · An unexplainable refusal](../simulations/10.md)
+- [S11 · A flawless demonstration](../simulations/11.md)
+- [S12 · The rival’s guarantee](../simulations/12.md)
+- [S13 · The qualified assurance report](../simulations/13.md)
+- [S14 · The unsolicited purchase](../simulations/14.md)
+- [S15 · A launch before the controls](../simulations/15.md)

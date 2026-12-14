@@ -1,0 +1,20 @@
+flowchart TD
+    N0["Identify use"]
+    N1["Acquire and design"]
+    N0 --> N1
+    N2["Develop and validate"]
+    N1 --> N2
+    N3["Approve or decline"]
+    N2 --> N3
+    N4["Release"]
+    N3 --> N4
+    N5["Retire"]
+    N3 --> N5
+    N6["Monitor"]
+    N4 --> N6
+    N7["Material change"]
+    N6 --> N7
+    N6 --> N5
+    N7 --> N2
+    N8["Revoke and reconcile"]
+    N5 --> N8

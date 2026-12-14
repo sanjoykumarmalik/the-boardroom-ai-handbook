@@ -1,0 +1,20 @@
+flowchart TD
+    N0["Released hours"]
+    N1["Consolidated time"]
+    N0 --> N1
+    N2["Fragmented time"]
+    N0 --> N2
+    N3["Cancelled shifts"]
+    N1 --> N3
+    N4["Extra orders"]
+    N1 --> N4
+    N5["Shorter queue"]
+    N1 --> N5
+    N6["Verify cash"]
+    N3 --> N6
+    N7["Check contribution"]
+    N4 --> N7
+    N8["Check wait time"]
+    N5 --> N8
+    N9["No cash credit"]
+    N2 --> N9

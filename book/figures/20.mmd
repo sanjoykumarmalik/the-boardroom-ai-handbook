@@ -1,0 +1,10 @@
+flowchart TD
+    A["Defined cohort"]
+    B{"Dependencies proved?"}
+    C["Repair binding gap"]
+    D["Run parallel comparison"]
+    E["Check excluded customers"]
+    A --> B
+    B -->|No| C
+    B -->|Yes| D
+    D --> E

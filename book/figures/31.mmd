@@ -1,0 +1,10 @@
+flowchart TD
+    A["Shared source"]
+    B{"Independent corroboration?"}
+    C["Contain common exposure"]
+    D["Continue sampling"]
+    E["Review propagation"]
+    A --> B
+    B -->|No| C
+    B -->|Yes| D
+    D --> E

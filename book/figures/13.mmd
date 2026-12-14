@@ -1,0 +1,10 @@
+flowchart TD
+    A["Observed bottleneck"]
+    B{"Admissible and owned?"}
+    C["Exclude or repair"]
+    D["Compare simple alternative"]
+    E["Fund decisive test"]
+    A --> B
+    B -->|No| C
+    B -->|Yes| D
+    D --> E

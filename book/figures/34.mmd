@@ -1,0 +1,22 @@
+flowchart TD
+    N0["Suspected event"]
+    N1["Business incident lead"]
+    N0 --> N1
+    N2["Privacy and legal"]
+    N1 --> N2
+    N3["Security and data"]
+    N1 --> N3
+    N4["Operations and suppliers"]
+    N1 --> N4
+    N5["External duties"]
+    N2 --> N5
+    N6["Recovery decision"]
+    N2 --> N6
+    N7["Containment"]
+    N3 --> N7
+    N3 --> N6
+    N8["Customer support"]
+    N4 --> N8
+    N4 --> N6
+    N9["Change program"]
+    N6 --> N9

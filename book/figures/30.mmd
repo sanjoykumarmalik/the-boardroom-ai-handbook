@@ -1,0 +1,10 @@
+flowchart TD
+    A["Supplier response"]
+    B{"Within communication mandate?"}
+    C["Buyer decision"]
+    D["Status exchange only"]
+    E["Reconcile commitments"]
+    A --> B
+    B -->|No| C
+    B -->|Yes| D
+    D --> E

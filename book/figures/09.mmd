@@ -1,0 +1,18 @@
+flowchart TD
+    N0["Customer question"]
+    N1["Market and date"]
+    N0 --> N1
+    N2["Access rights"]
+    N0 --> N2
+    N3["Eligible sources"]
+    N1 --> N3
+    N2 --> N3
+    N4["Controlling rule"]
+    N3 --> N4
+    N5["Unresolved conflict"]
+    N3 --> N5
+    N6["Supported answer"]
+    N4 --> N6
+    N7["Policy owner"]
+    N5 --> N7
+    N7 --> N3

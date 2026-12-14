@@ -1,0 +1,19 @@
+flowchart TD
+    N0["Recommendation"]
+    N1["Installation"]
+    N0 --> N1
+    N2["Observed success"]
+    N1 --> N2
+    N3["Observed failure"]
+    N1 --> N3
+    N4["Unknown result"]
+    N1 --> N4
+    N5["Verify evidence"]
+    N2 --> N5
+    N3 --> N5
+    N6["Follow up"]
+    N4 --> N6
+    N6 --> N5
+    N7["Correct catalogue"]
+    N5 --> N7
+    N7 --> N0

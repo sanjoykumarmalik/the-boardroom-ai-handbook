@@ -1,0 +1,10 @@
+flowchart TD
+    A["Management claim"]
+    B{"Independent population available?"}
+    C["Qualify reliance"]
+    D["Test design and operation"]
+    E["Report remaining uncertainty"]
+    A --> B
+    B -->|No| C
+    B -->|Yes| D
+    D --> E

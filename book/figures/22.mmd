@@ -1,0 +1,11 @@
+flowchart TD
+    A["Forecast saving"]
+    B{"Contract reduction enforceable?"}
+    C["Defer cash claim"]
+    D["Discount cash flows"]
+    E["Compare next best use"]
+    A --> B
+    B -->|No| C
+    B -->|Yes| D
+    C --> E
+    D --> E

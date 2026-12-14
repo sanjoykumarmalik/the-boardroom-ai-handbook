@@ -1,0 +1,11 @@
+flowchart TD
+    A["Incoming request"]
+    B{"Does policy settle it?"}
+    C["Estimate missing fact"]
+    D["Apply explicit rule"]
+    E["Authorized decision"]
+    A --> B
+    B -->|No| C
+    B -->|Yes| D
+    C --> E
+    D --> E

@@ -1,0 +1,21 @@
+flowchart TD
+    N0["Service goal"]
+    N1["Choose next step"]
+    N0 --> N1
+    N2["Read a record"]
+    N1 --> N2
+    N3["Propose payment"]
+    N1 --> N3
+    N2 --> N1
+    N4["Check authority"]
+    N3 --> N4
+    N5["Refuse or refer"]
+    N4 --> N5
+    N6["Execute once"]
+    N4 --> N6
+    N7["Settlement proof"]
+    N6 --> N7
+    N8["Uncertain status"]
+    N6 --> N8
+    N9["Reconcile before retry"]
+    N8 --> N9

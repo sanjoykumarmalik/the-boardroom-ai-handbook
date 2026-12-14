@@ -1,0 +1,10 @@
+flowchart TD
+    A["Flagged purchase"]
+    B{"Evidence sufficient to block?"}
+    C["Seek confirmation"]
+    D["Authorized hold"]
+    E["Review losses and disruption"]
+    A --> B
+    B -->|No| C
+    B -->|Yes| D
+    D --> E
