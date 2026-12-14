@@ -10,6 +10,12 @@ A customer is told a refund is on its way. Was that an explanation, an approved 
 
 [Contents](book/contents.md)
 
+---
+
+<p align="center"><a href="https://sanjoykumarmalik.substack.com/subscribe" target="_blank"><img src="book/images/subscribe-to-substack.png" width="418" alt="Agentic AI Engineering"/></a></p>
+
+---
+
 ## Explore the book
 
 - [Part 1 · Why AI belongs in the boardroom](book/parts/01.md)
