@@ -13,6 +13,7 @@ A customer is told a refund is on its way. Was that an explanation, an approved 
 ---
 
 <p align="center"><a href="https://sanjoykumarmalik.substack.com/subscribe" target="_blank"><img src="book/images/subscribe-to-substack.png" width="418" alt="Agentic AI Engineering"/></a></p>
+<p align="center"><a href="https://sanjoykumarmalik.substack.com/subscribe" target="_blank">Subscribe to Agentic AI Engineering Publication</a></p>
 
 ---
 
