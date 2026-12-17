@@ -38,19 +38,25 @@ A customer is told a refund is on its way. Was that an explanation, an approved 
 
 ## Disclaimer
 
-*The Boardroom AI Handbook* is intended for educational and informational purposes only. It does not constitute legal, financial, investment, regulatory, employment, cybersecurity, privacy, or other professional advice.
+*The Boardroom AI Handbook* is provided “as is,” without warranty of any kind, express or implied, for educational and informational purposes only. It does not constitute legal, financial, investment, accounting, tax, regulatory, employment, cybersecurity, privacy, compliance, or other professional advice.
 
-The frameworks, governance models, decision matrices, assessment tools, templates, and recommendations presented in this handbook are designed to support informed executive judgment and board-level decision-making. Organizations should adapt them to their specific business context, industry, operating model, risk appetite, and applicable legal and regulatory obligations.
+This handbook has been developed using generative AI under human direction. The materials may contain inaccuracies, omissions, outdated information, or AI-generated errors. No guarantee is made regarding their accuracy, completeness, reliability, suitability, or fitness for any particular purpose.
 
-Illustrative scenarios, financial calculations, and hypothetical examples are provided for explanatory purposes. They do not represent guaranteed outcomes, investment returns, or universally applicable business practices.
+The frameworks, governance models, decision matrices, assessment tools, scorecards, templates, and recommendations presented in this handbook are designed to support informed executive judgment and board-level decision-making. Organizations should independently evaluate and adapt them to their specific business context, industry, operating model, organizational maturity, risk appetite, and applicable legal and regulatory obligations.
 
-References to laws, regulations, standards, and third-party publications reflect information available as of the research cut-off date. Their applicability, interpretation, and enforcement may change over time and vary across jurisdictions.
+Illustrative scenarios, financial calculations, investment projections, authority levels, risk classifications, assessment scores, decision thresholds, and hypothetical examples are provided for explanatory purposes. They do not represent guaranteed outcomes, investment returns, universal benchmarks, mandatory requirements, or universally applicable business practices.
 
-The original frameworks presented in this handbook have not been independently certified or validated as industry standards. Their adoption does not establish regulatory compliance, provide assurance, or guarantee the effectiveness of an organization's AI governance arrangements.
+References to laws, regulations, standards, regulatory guidance, and third-party publications reflect information available as of the stated research cut-off date. Their applicability, interpretation, enforcement, and legal status may change over time and vary across jurisdictions. Readers are responsible for independently verifying current requirements with authoritative sources and qualified professionals.
 
-Boards, executives, and organizations remain responsible for their decisions, delegated authority, implementation choices, and resulting consequences. Readers should exercise independent judgment and seek qualified professional advice before acting on the material presented.
+The frameworks and governance instruments developed for this handbook have not been independently certified or validated as industry standards. Their adoption does not establish regulatory compliance, constitute independent assurance, satisfy statutory or fiduciary obligations by itself, or guarantee the effectiveness of an organization's AI governance arrangements.
 
-To the extent permitted by applicable law, the author disclaims liability for any loss, damage, or adverse consequence arising from the use of, or reliance upon, this handbook.
+Boards, directors, executives, and organizations remain responsible for exercising independent judgment, fulfilling their respective duties and obligations, overseeing delegated authority, evaluating material risks, and making informed decisions regarding AI strategy, investments, implementation, governance, and oversight.
+
+Readers should seek appropriate legal, financial, regulatory, technical, and other professional advice before acting on the materials presented in this handbook, particularly when decisions may have significant strategic, financial, operational, ethical, legal, or societal consequences.
+
+To the maximum extent permitted by applicable law, the curator, maintainer, and contributors accept no liability for any financial losses, investment losses, regulatory penalties, compliance failures, governance deficiencies, operational disruptions, reputational damage, privacy breaches, security incidents, or other adverse consequences arising from the use of or reliance on this handbook.
+
+Readers should exercise independent professional judgment and apply appropriate due diligence in all decisions.
 
 ## Open Knowledge Initiative
 
