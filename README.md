@@ -54,9 +54,11 @@ To the extent permitted by applicable law, the author disclaims liability for an
 
 ## Open Knowledge Initiative
 
-*The Boardroom AI Handbook: A Director’s Guide to Strategy, Governance, and Responsible AI Adoption is an open knowledge initiative dedicated to strengthening AI literacy, strategic decision-making, and governance capabilities among board directors, C-suite executives, and corporate governance leaders worldwide.
+*The Boardroom AI Handbook: A Director’s Guide to Strategy, Governance, and Responsible AI Adoption* is an open knowledge initiative designed to strengthen AI literacy, strategic decision-making, and governance capabilities among board directors, C-suite executives, and corporate governance leaders worldwide.
 
-Its goal is to make AI understandable, governable, measurable, and accountable, equipping organizational leaders with the knowledge, frameworks, and practical instruments required to realize AI’s business potential while managing its risks and responsibilities.
+Its goal is to make AI understandable, governable, measurable, and accountable. The handbook equips organizational leaders with practical frameworks, assessment tools, and governance instruments to realize business value from AI while managing risks and fulfilling their oversight responsibilities.
+
+This handbook is freely accessible to the global business and governance community. Readers are encouraged to explore the material, apply the frameworks, share the repository, and contribute to its continuous improvement. Attribution to the original repository is appreciated.
 
 ### Open Access
 
@@ -69,7 +71,7 @@ This book is free for everyone.
 
 ### Content Development Philosophy
 
-The handbook follows a human-led, AI-assisted approach to knowledge development. It draws on corporate governance principles, enterprise architecture, technology leadership, business strategy, structured research, publicly documented case studies, and scenario-based learning.
+The handbook follows a human-led, AI-generated approach to knowledge development. It draws on corporate governance principles, enterprise architecture, technology leadership, business strategy, structured research, publicly documented case studies, and scenario-based learning.
 
 Generative AI assists in synthesizing knowledge, exploring concepts, developing scenarios, drafting content, and refining the writing. Human judgment guides the intellectual direction, central thesis, governance philosophy, strategic frameworks, learning objectives, and practical relevance of the handbook.
 
@@ -97,9 +99,3 @@ Feedback is an integral part of this initiative. Suggestions, corrections, const
 If you find this book helpful, **please ⭐ star this repository** so more architects, engineers and AI practitioners can discover it.
 
 Your feedback and contributions will help make this book a better resource for the entire AI engineering community.
-
-## Copyright
-
-Copyright © 2026 Sanjoy Kumar Malik. All rights reserved.
-
-You may read this book and run the code for your own learning. No part of it may be republished or redistributed without the author's written permission. Third-party materials and marks belong to their respective owners.
